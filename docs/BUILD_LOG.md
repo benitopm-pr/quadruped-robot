@@ -33,3 +33,12 @@
 **Actual:** Finished design.
 
 **Next:** Start planning test of the leg.
+
+## 14/09/2026
+**Did:** Configuration and leveling of 3D printer
+
+**Expected:** Leg v1 design printed
+
+**Actual:** Facing many issues with lack of adhesion on bed and stringing refer to 3d printing notes for more detailed info.
+
+**Next:** Start planning test of the leg.

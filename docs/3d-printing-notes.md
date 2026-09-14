@@ -28,3 +28,17 @@ and travels to start another.
 0.2mm) — look reasonable, not the likely cause.
 **Testing:** increasing retraction length to 1.5mm.
 **Status:** in progress.
+
+## Tangled stringing / filament pileup on feature-dense areas
+**Symptom:** clean areas with widely-spaced features print fine, but
+areas with closely-packed small features (e.g. a rectangular cutout
+next to a round hole) develop a tangled, melted mess of stringy
+plastic — string from one nozzle travel gets dragged and re-melted
+by subsequent passes, snowballing into a chaotic blob.
+**Cause:** insufficient retraction/Z-hop for the amount of short
+travel moves in a tightly packed feature area — a string that isn't
+fully cleared gets caught and compounded layer after layer.
+**Testing:** retraction length increased to 1.5mm, Z-hop kept at
+0.2mm, first layer temperature lowered from 220°C to 210°C (changed
+together — not isolated, so can't yet confirm which change mattered).
+**Status:** in progress.
